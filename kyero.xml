@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <kyero>
+    <feed_version>3</feed_version>
+  </kyero>
+  <property>
+    <id>serenity-007</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Serenity 007</ref>
+    <price>1750000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>227</built>
+      <plot>876</plot>
+    </surface_area>
+    <desc>
+      <en>Ibizan-style new build villa with sea views in La Fustera, Benissa. Part of Serenity Villas, a small collection of single-family homes in La Fustera, Benissa Costa, that blends the charm of Ibizan architecture with Mediterranean comfort. Clean lines, cubic volumes and natural materials such as wood and stone create warm, timeless spaces, with open-plan living areas that flow onto the terraces and private swimming pool. La Fustera beach is about 1 km away, and Calpe, Moraira and Benissa are around 10 minutes by car.
+
+3 bedrooms, 2 bathrooms + 1 guest toilet. Plot 876 m², interior 227 m², exterior areas 318 m² (total built 545 m²). Sea views. Status: Off-plan project. Ref. Serenity 007.</en>
+      <es>Villa de obra nueva de estilo ibicenco con vistas al mar en La Fustera, Benissa. Forma parte de Serenity Villas, un pequeño conjunto de viviendas unifamiliares en La Fustera, Benissa Costa, que une el encanto de la arquitectura ibicenca con el confort mediterráneo. Líneas limpias, volúmenes cúbicos y materiales naturales como la madera y la piedra crean espacios cálidos y atemporales, con zonas de día diáfanas abiertas a las terrazas y a la piscina privada. La playa de La Fustera está a 1 km aproximadamente, y Calpe, Moraira y Benissa a unos 10 minutos en coche.
+
+3 dormitorios, 2 baños + 1 aseo. Parcela 876 m², interior 227 m², zonas exteriores 318 m² (total construido 545 m²). Vistas al mar. Estado: Proyecto sobre plano. Ref. Serenity 007.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-08.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>serenity-045</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Serenity 045</ref>
+    <price>890000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>139</built>
+      <plot>800</plot>
+    </surface_area>
+    <desc>
+      <en>New build Ibizan-style villa in La Fustera, Benissa. Part of Serenity Villas, a small collection of single-family homes in La Fustera, Benissa Costa, inspired by the bright aesthetics of Ibiza. Clean lines, natural materials and lush vegetation give each plot privacy and a green, tranquil setting. Open-plan living spaces connect with the terraces and private swimming pool. La Fustera beach is about 1 km away, and Calpe, Moraira and Benissa are around 10 minutes by car.
+
+3 bedrooms, 2 bathrooms. Plot 800 m², interior 139 m², exterior areas 150 m² (total built 289 m²). Status: Off-plan project. Ref. Serenity 045.</en>
+      <es>Villa de obra nueva de estilo ibicenco en La Fustera, Benissa. Forma parte de Serenity Villas, un pequeño conjunto de viviendas unifamiliares en La Fustera, Benissa Costa, inspirado en la estética luminosa de Ibiza. Líneas limpias, materiales naturales y abundante vegetación dan a cada parcela privacidad y un entorno verde y tranquilo. Las zonas de día diáfanas se abren a las terrazas y a la piscina privada. La playa de La Fustera está a 1 km aproximadamente, y Calpe, Moraira y Benissa a unos 10 minutos en coche.
+
+3 dormitorios, 2 baños. Parcela 800 m², interior 139 m², zonas exteriores 150 m² (total construido 289 m²). Estado: Proyecto sobre plano. Ref. Serenity 045.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-06.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>serenity-046</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Serenity 046</ref>
+    <price>890000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>139</built>
+      <plot>800</plot>
+    </surface_area>
+    <desc>
+      <en>New build Ibizan-style villa in La Fustera, Benissa. Part of Serenity Villas, a small collection of single-family homes in La Fustera, Benissa Costa, inspired by the bright aesthetics of Ibiza. Clean lines, natural materials and lush vegetation give each plot privacy and a green, tranquil setting. Open-plan living spaces connect with the terraces and private swimming pool. La Fustera beach is about 1 km away, and Calpe, Moraira and Benissa are around 10 minutes by car.
+
+3 bedrooms, 2 bathrooms. Plot 800 m², interior 139 m², exterior areas 150 m² (total built 289 m²). Status: Off-plan project. Ref. Serenity 046.</en>
+      <es>Villa de obra nueva de estilo ibicenco en La Fustera, Benissa. Forma parte de Serenity Villas, un pequeño conjunto de viviendas unifamiliares en La Fustera, Benissa Costa, inspirado en la estética luminosa de Ibiza. Líneas limpias, materiales naturales y abundante vegetación dan a cada parcela privacidad y un entorno verde y tranquilo. Las zonas de día diáfanas se abren a las terrazas y a la piscina privada. La playa de La Fustera está a 1 km aproximadamente, y Calpe, Moraira y Benissa a unos 10 minutos en coche.
+
+3 dormitorios, 2 baños. Parcela 800 m², interior 139 m², zonas exteriores 150 m² (total construido 289 m²). Estado: Proyecto sobre plano. Ref. Serenity 046.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-06.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>heritage-202</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Heritage 202</ref>
+    <price>1690000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Serrallonga</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>255</built>
+      <plot>11672</plot>
+    </surface_area>
+    <desc>
+      <en>Heritage villa on a large private plot in Serrallonga, Benissa. Part of the Heritage collection by Grupo Turis, this villa reinterprets traditional Mediterranean architecture in a contemporary way: whitewashed façades, pitched roofs and terracotta tiles combined with clean lines, large openings and exposed timber beams. The open-plan living, dining and kitchen area connects with covered terraces and the swimming pool, and the exceptionally large plot in the peaceful Serrallonga area offers outstanding privacy.
+
+3 bedrooms, 2 bathrooms + 1 guest toilet. Plot 11672 m², interior 255 m², exterior areas 169 m² (total built 423 m²). Status: Off-plan project. Ref. Heritage 202.</en>
+      <es>Villa Heritage en una gran parcela privada en Serrallonga, Benissa. De la colección Heritage de Grupo Turis, esta villa reinterpreta la arquitectura mediterránea tradicional de forma contemporánea: fachadas encaladas, cubiertas inclinadas y teja árabe combinadas con líneas limpias, grandes huecos y vigas de madera vista. El salón-comedor-cocina diáfano se abre a porches y a la piscina, y la gran parcela en la tranquila zona de Serrallonga ofrece una privacidad excepcional.
+
+3 dormitorios, 2 baños + 1 aseo. Parcela 11672 m², interior 255 m², zonas exteriores 169 m² (total construido 423 m²). Estado: Proyecto sobre plano. Ref. Heritage 202.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-08.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-023</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 023</ref>
+    <price>2450000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Raco de Galeno</location_detail>
+    <beds>4</beds>
+    <baths>4</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>436</built>
+      <plot>1530</plot>
+    </surface_area>
+    <desc>
+      <en>Luxury villa with panoramic sea views in Raco de Galeno, Benissa. Exceptional villa in the prestigious Raco de Galeno urbanisation, Benissa Costa, with panoramic sea views from every level. Floor-to-ceiling windows, open-plan living and dining areas and a high-end kitchen open onto large terraces and an infinity pool. Every bedroom has its own en-suite bathroom and terrace. Underfloor heating, air conditioning and home automation. The building licence has been granted, so works can start immediately (approx. 18 months to completion).
+
+4 bedrooms, 4 bathrooms + 1 guest toilet. Plot 1530 m², interior 436 m², exterior areas 350 m² (total built 786 m²). Sea views. Status: Building licence granted, ready to build. Ref. Project 023.</en>
+      <es>Villa de lujo con vistas panorámicas al mar en Raco de Galeno, Benissa. Villa excepcional en la prestigiosa urbanización Raco de Galeno, Benissa Costa, con vistas panorámicas al mar desde todas las plantas. Ventanales de suelo a techo, salón-comedor diáfano y cocina de alta gama abiertos a amplias terrazas y piscina infinity. Todos los dormitorios tienen baño en suite y terraza propia. Suelo radiante, aire acondicionado y domótica. Licencia concedida: las obras pueden empezar de inmediato (unos 18 meses de ejecución).
+
+4 dormitorios, 4 baños + 1 aseo. Parcela 1530 m², interior 436 m², zonas exteriores 350 m² (total construido 786 m²). Vistas al mar. Estado: Licencia concedida, lista para construir. Ref. Project 023.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: LICENCE - READY TO BUILD.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-06.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-508</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 508</ref>
+    <price>3750000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Montemar</location_detail>
+    <beds>4</beds>
+    <baths>4</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>502</built>
+      <plot>1017</plot>
+    </surface_area>
+    <desc>
+      <en>Contemporary villa with panoramic sea views in Montemar, Benissa. Striking new project in the established residential area of Montemar, Benissa, with panoramic sea views from Moraira to Calpe. Set on a plot with dual access and designed across several levels following the terrain: garage level, a guest floor with two en-suite bedrooms, a main floor with open-plan living, dining and kitchen around an interior patio opening onto the terrace and infinity-style pool, and an upper floor with two private en-suite bedrooms with sea-view terrace.
+
+4 bedrooms, 4 bathrooms + 1 guest toilet. Plot 1017 m², interior 502 m², exterior areas 244 m² (total built 746 m²). Sea views. Status: Off-plan project. Ref. Project 508.</en>
+      <es>Villa contemporánea con vistas panorámicas al mar en Montemar, Benissa. Nuevo proyecto singular en la consolidada zona residencial de Montemar, Benissa, con vistas panorámicas al mar de Moraira a Calpe. En una parcela con doble acceso y diseñado en varios niveles adaptados al terreno: planta garaje, planta de invitados con dos dormitorios en suite, planta principal con salón-comedor-cocina diáfano en torno a un patio interior y abierto a la terraza y piscina desbordante, y planta alta con dos dormitorios en suite con terraza y vistas al mar.
+
+4 dormitorios, 4 baños + 1 aseo. Parcela 1017 m², interior 502 m², zonas exteriores 244 m² (total construido 746 m²). Vistas al mar. Estado: Proyecto sobre plano. Ref. Project 508.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-09.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-018</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 018</ref>
+    <price>1950000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>4</beds>
+    <baths>3</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>269</built>
+      <plot>1046</plot>
+    </surface_area>
+    <desc>
+      <en>Sea view villa with Ibizan charm in La Fustera, Benissa. New build villa combining contemporary architecture with the warmth of Ibizan design, in the sought-after area of La Fustera, Benissa Costa, with panoramic sea views and just minutes from the beach, supermarkets and restaurants. Over two levels: an open-plan living, dining and kitchen area with island opening onto a south-facing terrace, plus a bedroom on the ground floor; upstairs, the master suite with private terrace and further bedrooms. Pergola-covered BBQ area, swimming pool, underfloor heating and ducted air conditioning.
+
+4 bedrooms, 3 bathrooms. Plot 1046 m², interior 269 m², exterior areas 266 m² (total built 535 m²). Sea views. Status: Off-plan project. Ref. Project 018.</en>
+      <es>Villa con vistas al mar y encanto ibicenco en La Fustera, Benissa. Villa de obra nueva que une arquitectura contemporánea y la calidez del diseño ibicenco, en la zona de La Fustera, Benissa Costa, con vistas panorámicas al mar y a pocos minutos de la playa, supermercados y restaurantes. En dos plantas: salón-comedor-cocina diáfano con isla abierto a una terraza orientada al sur, y un dormitorio en planta baja; arriba, la suite principal con terraza propia y el resto de dormitorios. Zona de barbacoa con pérgola, piscina, suelo radiante y aire acondicionado por conductos.
+
+4 dormitorios, 3 baños. Parcela 1046 m², interior 269 m², zonas exteriores 266 m² (total construido 535 m²). Vistas al mar. Estado: Proyecto sobre plano. Ref. Project 018.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-09.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-035</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 035</ref>
+    <price>2850000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>4</beds>
+    <baths>3</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>342</built>
+      <plot>800</plot>
+    </surface_area>
+    <desc>
+      <en>Contemporary villa with panoramic sea views in La Fustera, Benissa. Exclusive new build villa designed by Pepe Giner Arquitectos, a 3-minute walk from La Fustera beach in Benissa Costa. Natural stone, wood and soft neutral tones over three levels: a basement with gym, laundry and technical rooms; a ground floor with open-plan living, dining and kitchen opening onto the terrace and infinity pool with panoramic sea views, plus two bedrooms; and a first floor conceived as a private master suite with walk-in closet, covered terrace and solarium.
+
+4 bedrooms, 3 bathrooms + 1 guest toilet. Plot 800 m², interior 342 m², exterior areas 374 m² (total built 716 m²). Sea views. Status: Off-plan project. Ref. Project 035.</en>
+      <es>Villa contemporánea con vistas panorámicas al mar en La Fustera, Benissa. Exclusiva villa de obra nueva diseñada por Pepe Giner Arquitectos, a 3 minutos a pie de la playa de La Fustera, en Benissa Costa. Piedra natural, madera y tonos neutros en tres plantas: sótano con gimnasio, lavandería y cuartos técnicos; planta baja con salón-comedor-cocina diáfano abierto a la terraza y piscina infinity con vistas panorámicas al mar, y dos dormitorios; y primera planta concebida como suite principal privada con vestidor, porche y solárium.
+
+4 dormitorios, 3 baños + 1 aseo. Parcela 800 m², interior 342 m², zonas exteriores 374 m² (total construido 716 m²). Vistas al mar. Estado: Proyecto sobre plano. Ref. Project 035.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-09.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-10.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>oasis-003</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Oasis 003</ref>
+    <price>1250000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>0</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>3</beds>
+    <baths>3</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>145</built>
+      <plot>860</plot>
+    </surface_area>
+    <desc>
+      <en>Fully renovated Mediterranean villa with sea views in La Fustera, Benissa. La Pinada: a fully renovated villa turned into a Mediterranean-style oasis, 1 km from La Fustera beach, supermarket and restaurants, with sea views. Open-plan living, dining and kitchen with central island opening onto the covered porch and pool terrace. Exposed wooden beams, lime-effect finishes and natural tones. Master suite with private terrace. Covered porches and pergolas, BBQ area, freeform swimming pool, large sun terraces and pergola-covered parking.
+
+3 bedrooms, 3 bathrooms + 1 guest toilet. Plot 860 m², interior 145 m², exterior areas 483 m² (total built 627 m²). Sea views. Status: Complete renovation. Ref. Oasis 003.</en>
+      <es>Villa mediterránea totalmente reformada con vistas al mar en La Fustera, Benissa. La Pinada: villa totalmente reformada convertida en un oasis de estilo mediterráneo, a 1 km de la playa de La Fustera, supermercado y restaurantes, con vistas al mar. Salón-comedor-cocina diáfano con isla central abierto al porche y a la terraza de la piscina. Vigas de madera vista, acabados efecto cal y tonos naturales. Suite principal con terraza privada. Porches y pérgolas, zona de barbacoa, piscina de formas libres, amplias terrazas y aparcamiento cubierto con pérgola.
+
+3 dormitorios, 3 baños + 1 aseo. Parcela 860 m², interior 145 m², zonas exteriores 483 m² (total construido 627 m²). Vistas al mar. Estado: Reforma integral. Ref. Oasis 003.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>Renovated</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: INTEGRAL REFORM.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-09.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>oasis-004</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Oasis 004</ref>
+    <price>2250000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>0</new_build>
+    <type>villa</type>
+    <town>Benissa</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>La Fustera</location_detail>
+    <beds>4</beds>
+    <baths>5</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>300</built>
+      <plot>1070</plot>
+    </surface_area>
+    <desc>
+      <en>Renovated Oasis villa with sea views in La Fustera, Benissa. Villa in La Fustera, Benissa Costa, undergoing a complete renovation in the Oasis style: natural materials, warm Mediterranean tones and spaces designed for well-being, with sea views. Open living areas connected to terraces and a private swimming pool, high-quality fit-out and a short drive to the beach, restaurants and the towns of Calpe and Moraira.
+
+4 bedrooms, 5 bathrooms + 1 guest toilet. Plot 1070 m², interior 300 m², exterior areas 296 m² (total built 596 m²). Sea views. Status: Complete renovation. Ref. Oasis 004.</en>
+      <es>Villa Oasis reformada con vistas al mar en La Fustera, Benissa. Villa en La Fustera, Benissa Costa, con reforma integral en estilo Oasis: materiales naturales, tonos cálidos mediterráneos y espacios pensados para el bienestar, con vistas al mar. Zonas de día abiertas a terrazas y piscina privada, acabados de alta calidad y a pocos minutos de la playa, restaurantes y de Calpe y Moraira.
+
+4 dormitorios, 5 baños + 1 aseo. Parcela 1070 m², interior 300 m², zonas exteriores 296 m² (total construido 596 m²). Vistas al mar. Estado: Reforma integral. Ref. Oasis 004.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>Renovated</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: INTEGRAL REFORM.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-09.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-10.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-11.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-12.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-13.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-14.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-15.jpg</url>
+      </image>
+      <image id="16">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-16.jpg</url>
+      </image>
+      <image id="17">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-17.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-026</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 026</ref>
+    <price>1190000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Calpe</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Pla Roig</location_detail>
+    <beds>3</beds>
+    <baths>2</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>172</built>
+      <plot>800</plot>
+    </surface_area>
+    <desc>
+      <en>Modern single-storey villa in Pla Roig, Calpe. Modern one-level villa in the quiet, established urbanisation of Pla Roig in Calpe, one of the most popular residential areas thanks to its flat terrain and its location within walking distance of supermarkets, restaurants, the beach and the town centre. Spacious living-dining room with open-plan kitchen, master bedroom with en-suite bathroom, covered porch, terrace and private swimming pool, low-maintenance garden and parking on the plot.
+
+3 bedrooms, 2 bathrooms. Plot 800 m², interior 172 m², exterior areas 190 m² (total built 362 m²). Status: Off-plan project. Ref. Project 026.</en>
+      <es>Villa moderna en una sola planta en Pla Roig, Calpe. Villa moderna en una sola planta en la tranquila y consolidada urbanización Pla Roig de Calpe, una de las zonas residenciales más buscadas por su terreno llano y su cercanía a pie a supermercados, restaurantes, la playa y el centro. Amplio salón-comedor con cocina abierta, dormitorio principal con baño en suite, porche, terraza y piscina privada, jardín de bajo mantenimiento y aparcamiento en la parcela.
+
+3 dormitorios, 2 baños. Parcela 800 m², interior 172 m², zonas exteriores 190 m² (total construido 362 m²). Estado: Proyecto sobre plano. Ref. Project 026.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-04.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>project-027</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Project 027</ref>
+    <price>1525000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Calpe</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Pla Roig</location_detail>
+    <beds>3</beds>
+    <baths>3</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>249</built>
+      <plot>800</plot>
+    </surface_area>
+    <desc>
+      <en>New build villa in Pla Roig, Calpe. New build villa in the quiet, established urbanisation of Pla Roig in Calpe, on flat land and within walking distance of supermarkets, restaurants, the beach and the town centre. Contemporary design with bright open-plan living, dining and kitchen opening onto the terrace and private swimming pool, high-quality fit-out and parking on the plot.
+
+3 bedrooms, 3 bathrooms + 1 guest toilet. Plot 800 m², interior 249 m², exterior areas 115 m² (total built 364 m²). Status: Off-plan project. Ref. Project 027.</en>
+      <es>Villa de obra nueva en Pla Roig, Calpe. Villa de obra nueva en la tranquila y consolidada urbanización Pla Roig de Calpe, en terreno llano y a poca distancia a pie de supermercados, restaurantes, la playa y el centro. Diseño contemporáneo con salón-comedor-cocina diáfano y luminoso abierto a la terraza y a la piscina privada, acabados de alta calidad y aparcamiento en la parcela.
+
+3 dormitorios, 3 baños + 1 aseo. Parcela 800 m², interior 249 m², zonas exteriores 115 m² (total construido 364 m²). Estado: Proyecto sobre plano. Ref. Project 027.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-08.jpg</url>
+      </image>
+    </images>
+  </property>
+  <property>
+    <id>oasis-005</id>
+    <date>2026-12-14 13:54:04</date>
+    <ref>Oasis 005</ref>
+    <price>3450000</price>
+    <currency>EUR</currency>
+    <price_freq>sale</price_freq>
+    <part_ownership>0</part_ownership>
+    <leasehold>0</leasehold>
+    <new_build>1</new_build>
+    <type>villa</type>
+    <town>Altea</town>
+    <province>Alicante</province>
+    <country>Spain</country>
+    <location_detail>Altea Hills</location_detail>
+    <beds>4</beds>
+    <baths>3</baths>
+    <pool>1</pool>
+    <surface_area>
+      <built>496</built>
+      <plot>1297</plot>
+    </surface_area>
+    <desc>
+      <en>Luxury Oasis villa with sea views in Altea Hills. Oasis villa in the prestigious, gated community of Altea Hills, with sea views and close to Marina Greenwich and its restaurants and nautical services. Warm Mediterranean architecture of stone walls, rendered volumes and cascading greenery; inside, an open-plan living, dining and kitchen area with understated luxury, serene bedrooms, home automation and security systems, and an energy-efficient design. Building licence granted, ready to build.
+
+4 bedrooms, 3 bathrooms + 1 guest toilet. Plot 1297 m², interior 496 m², exterior areas 289 m² (total built 785 m²). Sea views. Status: Building licence granted, ready to build. Ref. Oasis 005.</en>
+      <es>Villa Oasis de lujo con vistas al mar en Altea Hills. Villa Oasis en la prestigiosa urbanización con seguridad de Altea Hills, con vistas al mar y cerca de Marina Greenwich, con sus restaurantes y servicios náuticos. Arquitectura mediterránea cálida con muros de piedra, volúmenes enfoscados y vegetación en cascada; en el interior, salón-comedor-cocina diáfano de lujo discreto, dormitorios serenos, domótica y sistemas de seguridad, y diseño eficiente. Licencia concedida, lista para construir.
+
+4 dormitorios, 3 baños + 1 aseo. Parcela 1297 m², interior 496 m², zonas exteriores 289 m² (total construido 785 m²). Vistas al mar. Estado: Licencia concedida, lista para construir. Ref. Oasis 005.</es>
+    </desc>
+    <features>
+      <feature>Private pool</feature>
+      <feature>New build</feature>
+      <feature>Sea views</feature>
+    </features>
+    <notes>Grupo Turis Promociones price list. Agency commission 2.5%. Stage: LICENCE - READY TO BUILD. Commission shared with Kaza Exclusive.</notes>
+    <images>
+      <image id="1">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-01.jpg</url>
+      </image>
+      <image id="2">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-02.jpg</url>
+      </image>
+      <image id="3">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-03.jpg</url>
+      </image>
+      <image id="4">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-04.jpg</url>
+      </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-05.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-06.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-07.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-08.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-09.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-10.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-11.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-12.jpg</url>
+      </image>
+    </images>
+  </property>
+</root>
