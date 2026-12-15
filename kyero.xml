@@ -5,7 +5,7 @@
   </kyero>
   <property>
     <id>serenity-007</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Serenity 007</ref>
     <price>1750000</price>
     <currency>EUR</currency>
@@ -17,7 +17,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Avenida Fustera, La Fustera</location_detail>
     <beds>3</beds>
     <baths>2</baths>
     <pool>1</pool>
@@ -68,7 +68,7 @@
   </property>
   <property>
     <id>serenity-045</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Serenity 045</ref>
     <price>890000</price>
     <currency>EUR</currency>
@@ -80,7 +80,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Avenida Fustera, La Fustera</location_detail>
     <beds>3</beds>
     <baths>2</baths>
     <pool>1</pool>
@@ -124,7 +124,7 @@
   </property>
   <property>
     <id>serenity-046</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Serenity 046</ref>
     <price>890000</price>
     <currency>EUR</currency>
@@ -136,7 +136,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Calle Julivert, La Fustera</location_detail>
     <beds>3</beds>
     <baths>2</baths>
     <pool>1</pool>
@@ -180,7 +180,7 @@
   </property>
   <property>
     <id>heritage-202</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Heritage 202</ref>
     <price>1690000</price>
     <currency>EUR</currency>
@@ -192,7 +192,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Serrallonga</location_detail>
+    <location_detail>Partida Serrallonga</location_detail>
     <beds>3</beds>
     <baths>2</baths>
     <pool>1</pool>
@@ -242,7 +242,7 @@
   </property>
   <property>
     <id>project-023</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 023</ref>
     <price>2450000</price>
     <currency>EUR</currency>
@@ -254,7 +254,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Raco de Galeno</location_detail>
+    <location_detail>Calle Co, Raco de Galeno</location_detail>
     <beds>4</beds>
     <baths>4</baths>
     <pool>1</pool>
@@ -299,7 +299,7 @@
   </property>
   <property>
     <id>project-508</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 508</ref>
     <price>3750000</price>
     <currency>EUR</currency>
@@ -311,7 +311,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Montemar</location_detail>
+    <location_detail>Calle Falco / Calle Colom, Montemar</location_detail>
     <beds>4</beds>
     <baths>4</baths>
     <pool>1</pool>
@@ -365,7 +365,7 @@
   </property>
   <property>
     <id>project-018</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 018</ref>
     <price>1950000</price>
     <currency>EUR</currency>
@@ -377,7 +377,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Calle Sauc, La Fustera</location_detail>
     <beds>4</beds>
     <baths>3</baths>
     <pool>1</pool>
@@ -431,7 +431,7 @@
   </property>
   <property>
     <id>project-035</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 035</ref>
     <price>2850000</price>
     <currency>EUR</currency>
@@ -443,7 +443,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Calle Blat, La Fustera</location_detail>
     <beds>4</beds>
     <baths>3</baths>
     <pool>1</pool>
@@ -500,7 +500,7 @@
   </property>
   <property>
     <id>oasis-003</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Oasis 003</ref>
     <price>1250000</price>
     <currency>EUR</currency>
@@ -512,7 +512,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Calle Fenoll, La Fustera</location_detail>
     <beds>3</beds>
     <baths>3</baths>
     <pool>1</pool>
@@ -566,7 +566,7 @@
   </property>
   <property>
     <id>oasis-004</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Oasis 004</ref>
     <price>2250000</price>
     <currency>EUR</currency>
@@ -578,7 +578,7 @@
     <town>Benissa</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>La Fustera</location_detail>
+    <location_detail>Calle Sauc, La Fustera</location_detail>
     <beds>4</beds>
     <baths>5</baths>
     <pool>1</pool>
@@ -656,7 +656,7 @@
   </property>
   <property>
     <id>project-026</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 026</ref>
     <price>1190000</price>
     <currency>EUR</currency>
@@ -668,7 +668,7 @@
     <town>Calpe</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Pla Roig</location_detail>
+    <location_detail>Urbanización Pla Roig</location_detail>
     <beds>3</beds>
     <baths>2</baths>
     <pool>1</pool>
@@ -706,7 +706,7 @@
   </property>
   <property>
     <id>project-027</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Project 027</ref>
     <price>1525000</price>
     <currency>EUR</currency>
@@ -718,7 +718,7 @@
     <town>Calpe</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Pla Roig</location_detail>
+    <location_detail>Urbanización Pla Roig</location_detail>
     <beds>3</beds>
     <baths>3</baths>
     <pool>1</pool>
@@ -768,7 +768,7 @@
   </property>
   <property>
     <id>oasis-005</id>
-    <date>2026-12-14 14:10:19</date>
+    <date>2026-12-15 13:35:33</date>
     <ref>Oasis 005</ref>
     <price>3450000</price>
     <currency>EUR</currency>
@@ -780,7 +780,7 @@
     <town>Altea</town>
     <province>Alicante</province>
     <country>Spain</country>
-    <location_detail>Altea Hills</location_detail>
+    <location_detail>Calle Noruega, Altea Hills</location_detail>
     <beds>4</beds>
     <baths>3</baths>
     <pool>1</pool>
