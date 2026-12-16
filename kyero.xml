@@ -5,7 +5,7 @@
   </kyero>
   <property>
     <id>serenity-007</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Serenity 007</ref>
     <price>1750000</price>
     <currency>EUR</currency>
@@ -38,7 +38,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-01.jpg</url>
@@ -64,11 +63,29 @@
       <image id="8">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-08.jpg</url>
       </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-en-1.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-en-2.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-en-3.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-es-1.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-es-2.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-007/serenity-007-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>serenity-045</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Serenity 045</ref>
     <price>890000</price>
     <currency>EUR</currency>
@@ -100,7 +117,6 @@
       <feature>Private pool</feature>
       <feature>New build</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-01.jpg</url>
@@ -120,11 +136,29 @@
       <image id="6">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-06.jpg</url>
       </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-en-1.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-en-2.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-en-3.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-es-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-es-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-045/serenity-045-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>serenity-046</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Serenity 046</ref>
     <price>890000</price>
     <currency>EUR</currency>
@@ -156,7 +190,6 @@
       <feature>Private pool</feature>
       <feature>New build</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-01.jpg</url>
@@ -176,11 +209,29 @@
       <image id="6">
         <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-06.jpg</url>
       </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-en-1.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-en-2.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-en-3.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-es-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-es-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/serenity-046/serenity-046-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>heritage-202</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Heritage 202</ref>
     <price>1690000</price>
     <currency>EUR</currency>
@@ -201,10 +252,10 @@
       <plot>11672</plot>
     </surface_area>
     <desc>
-      <en>Heritage villa on a large private plot in Serrallonga, Benissa. Part of the Heritage collection by Grupo Turis, this villa reinterprets traditional Mediterranean architecture in a contemporary way: whitewashed façades, pitched roofs and terracotta tiles combined with clean lines, large openings and exposed timber beams. The open-plan living, dining and kitchen area connects with covered terraces and the swimming pool, and the exceptionally large plot in the peaceful Serrallonga area offers outstanding privacy.
+      <en>Heritage villa on a large private plot in Serrallonga, Benissa. Part of the Heritage collection, this villa reinterprets traditional Mediterranean architecture in a contemporary way: whitewashed façades, pitched roofs and terracotta tiles combined with clean lines, large openings and exposed timber beams. The open-plan living, dining and kitchen area connects with covered terraces and the swimming pool, and the exceptionally large plot in the peaceful Serrallonga area offers outstanding privacy.
 
 3 bedrooms, 2 bathrooms + 1 guest toilet. Plot 11672 m², interior 255 m², exterior areas 169 m² (total built 423 m²). Status: Off-plan project. Ref. Heritage 202.</en>
-      <es>Villa Heritage en una gran parcela privada en Serrallonga, Benissa. De la colección Heritage de Grupo Turis, esta villa reinterpreta la arquitectura mediterránea tradicional de forma contemporánea: fachadas encaladas, cubiertas inclinadas y teja árabe combinadas con líneas limpias, grandes huecos y vigas de madera vista. El salón-comedor-cocina diáfano se abre a porches y a la piscina, y la gran parcela en la tranquila zona de Serrallonga ofrece una privacidad excepcional.
+      <es>Villa Heritage en una gran parcela privada en Serrallonga, Benissa. De la colección Heritage, esta villa reinterpreta la arquitectura mediterránea tradicional de forma contemporánea: fachadas encaladas, cubiertas inclinadas y teja árabe combinadas con líneas limpias, grandes huecos y vigas de madera vista. El salón-comedor-cocina diáfano se abre a porches y a la piscina, y la gran parcela en la tranquila zona de Serrallonga ofrece una privacidad excepcional.
 
 3 dormitorios, 2 baños + 1 aseo. Parcela 11672 m², interior 255 m², zonas exteriores 169 m² (total construido 423 m²). Estado: Proyecto sobre plano. Ref. Heritage 202.</es>
     </desc>
@@ -212,7 +263,6 @@
       <feature>Private pool</feature>
       <feature>New build</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-01.jpg</url>
@@ -238,11 +288,29 @@
       <image id="8">
         <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-08.jpg</url>
       </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-en-1.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-en-2.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-en-3.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-es-1.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-es-2.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/heritage-202/heritage-202-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-023</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 023</ref>
     <price>2450000</price>
     <currency>EUR</currency>
@@ -263,10 +331,10 @@
       <plot>1530</plot>
     </surface_area>
     <desc>
-      <en>Luxury villa with panoramic sea views in Raco de Galeno, Benissa. Exceptional villa in the prestigious Raco de Galeno urbanisation, Benissa Costa, with panoramic sea views from every level. Floor-to-ceiling windows, open-plan living and dining areas and a high-end kitchen open onto large terraces and an infinity pool. Every bedroom has its own en-suite bathroom and terrace. Underfloor heating, air conditioning and home automation. The building licence has been granted, so works can start immediately (approx. 18 months to completion).
+      <en>Luxury villa with panoramic sea views in Raco de Galeno, Benissa. Exceptional villa in the prestigious Raco de Galeno urbanisation, Benissa Costa, with panoramic sea views from every level. Floor-to-ceiling windows, open-plan living and dining areas and a high-end kitchen open onto large terraces and an infinity pool. Every bedroom has its own en-suite bathroom and terrace. Underfloor heating and air conditioning. The building licence has been granted, so works can start immediately (approx. 18 months to completion).
 
 4 bedrooms, 4 bathrooms + 1 guest toilet. Plot 1530 m², interior 436 m², exterior areas 350 m² (total built 786 m²). Sea views. Status: Building licence granted, ready to build. Ref. Project 023.</en>
-      <es>Villa de lujo con vistas panorámicas al mar en Raco de Galeno, Benissa. Villa excepcional en la prestigiosa urbanización Raco de Galeno, Benissa Costa, con vistas panorámicas al mar desde todas las plantas. Ventanales de suelo a techo, salón-comedor diáfano y cocina de alta gama abiertos a amplias terrazas y piscina infinity. Todos los dormitorios tienen baño en suite y terraza propia. Suelo radiante, aire acondicionado y domótica. Licencia concedida: las obras pueden empezar de inmediato (unos 18 meses de ejecución).
+      <es>Villa de lujo con vistas panorámicas al mar en Raco de Galeno, Benissa. Villa excepcional en la prestigiosa urbanización Raco de Galeno, Benissa Costa, con vistas panorámicas al mar desde todas las plantas. Ventanales de suelo a techo, salón-comedor diáfano y cocina de alta gama abiertos a amplias terrazas y piscina infinity. Todos los dormitorios tienen baño en suite y terraza propia. Suelo radiante y aire acondicionado. Licencia concedida: las obras pueden empezar de inmediato (unos 18 meses de ejecución).
 
 4 dormitorios, 4 baños + 1 aseo. Parcela 1530 m², interior 436 m², zonas exteriores 350 m² (total construido 786 m²). Vistas al mar. Estado: Licencia concedida, lista para construir. Ref. Project 023.</es>
     </desc>
@@ -275,7 +343,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: LICENCE - READY TO BUILD.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-01.jpg</url>
@@ -295,11 +362,29 @@
       <image id="6">
         <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-06.jpg</url>
       </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-en-1.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-en-2.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-en-3.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-es-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-es-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/project-023/project-023-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-508</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 508</ref>
     <price>3750000</price>
     <currency>EUR</currency>
@@ -332,7 +417,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-01.jpg</url>
@@ -361,11 +445,29 @@
       <image id="9">
         <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-09.jpg</url>
       </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-en-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-en-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-en-3.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-es-1.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-es-2.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/project-508/project-508-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-018</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 018</ref>
     <price>1950000</price>
     <currency>EUR</currency>
@@ -398,7 +500,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-01.jpg</url>
@@ -427,11 +528,29 @@
       <image id="9">
         <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-09.jpg</url>
       </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-en-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-en-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-en-3.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-es-1.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-es-2.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/project-018/project-018-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-035</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 035</ref>
     <price>2850000</price>
     <currency>EUR</currency>
@@ -464,7 +583,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-01.jpg</url>
@@ -496,11 +614,29 @@
       <image id="10">
         <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-10.jpg</url>
       </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-en-1.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-en-2.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-en-3.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-es-1.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-es-2.jpg</url>
+      </image>
+      <image id="16">
+        <url>https://feed.grupoturispromociones.com/fotos/project-035/project-035-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>oasis-003</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Oasis 003</ref>
     <price>1250000</price>
     <currency>EUR</currency>
@@ -533,7 +669,6 @@
       <feature>Renovated</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: INTEGRAL REFORM.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-01.jpg</url>
@@ -562,11 +697,29 @@
       <image id="9">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-09.jpg</url>
       </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-en-1.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-en-2.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-en-3.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-es-1.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-es-2.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-003/oasis-003-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>oasis-004</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Oasis 004</ref>
     <price>2250000</price>
     <currency>EUR</currency>
@@ -599,7 +752,6 @@
       <feature>Renovated</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: INTEGRAL REFORM.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-01.jpg</url>
@@ -652,11 +804,29 @@
       <image id="17">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-17.jpg</url>
       </image>
+      <image id="18">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-en-1.jpg</url>
+      </image>
+      <image id="19">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-en-2.jpg</url>
+      </image>
+      <image id="20">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-en-3.jpg</url>
+      </image>
+      <image id="21">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-es-1.jpg</url>
+      </image>
+      <image id="22">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-es-2.jpg</url>
+      </image>
+      <image id="23">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-004/oasis-004-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-026</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 026</ref>
     <price>1190000</price>
     <currency>EUR</currency>
@@ -688,7 +858,6 @@
       <feature>Private pool</feature>
       <feature>New build</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-01.jpg</url>
@@ -702,11 +871,29 @@
       <image id="4">
         <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-04.jpg</url>
       </image>
+      <image id="5">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-en-1.jpg</url>
+      </image>
+      <image id="6">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-en-2.jpg</url>
+      </image>
+      <image id="7">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-en-3.jpg</url>
+      </image>
+      <image id="8">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-es-1.jpg</url>
+      </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-es-2.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-026/project-026-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>project-027</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Project 027</ref>
     <price>1525000</price>
     <currency>EUR</currency>
@@ -738,7 +925,6 @@
       <feature>Private pool</feature>
       <feature>New build</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 5%. Stage: PROJECT.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-01.jpg</url>
@@ -764,11 +950,29 @@
       <image id="8">
         <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-08.jpg</url>
       </image>
+      <image id="9">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-en-1.jpg</url>
+      </image>
+      <image id="10">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-en-2.jpg</url>
+      </image>
+      <image id="11">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-en-3.jpg</url>
+      </image>
+      <image id="12">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-es-1.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-es-2.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/project-027/project-027-memoria-es-3.jpg</url>
+      </image>
     </images>
   </property>
   <property>
     <id>oasis-005</id>
-    <date>2026-12-15 13:35:33</date>
+    <date>2026-12-16 13:23:22</date>
     <ref>Oasis 005</ref>
     <price>3450000</price>
     <currency>EUR</currency>
@@ -801,7 +1005,6 @@
       <feature>New build</feature>
       <feature>Sea views</feature>
     </features>
-    <notes>Grupo Turis Promociones price list. Agency commission 2.5%. Stage: LICENCE - READY TO BUILD. Commission shared with Kaza Exclusive.</notes>
     <images>
       <image id="1">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-01.jpg</url>
@@ -838,6 +1041,24 @@
       </image>
       <image id="12">
         <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-12.jpg</url>
+      </image>
+      <image id="13">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-en-1.jpg</url>
+      </image>
+      <image id="14">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-en-2.jpg</url>
+      </image>
+      <image id="15">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-en-3.jpg</url>
+      </image>
+      <image id="16">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-es-1.jpg</url>
+      </image>
+      <image id="17">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-es-2.jpg</url>
+      </image>
+      <image id="18">
+        <url>https://feed.grupoturispromociones.com/fotos/oasis-005/oasis-005-memoria-es-3.jpg</url>
       </image>
     </images>
   </property>
